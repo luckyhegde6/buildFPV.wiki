@@ -4,7 +4,7 @@ This page collects real build photos and manufacturer product images for learnin
 
 ## A real FPV quadcopter build
 
-![Racing drone with orange propellers and an onboard action camera](https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Racing_Drone.jpg/960px-Racing_Drone.jpg)
+![Racing drone with orange propellers and an onboard action camera](images/960px-Racing_Drone-c9c2bd15.jpg)
 
 **What to spot:** the central frame, four motor/propeller assemblies, camera protection, battery area, antennas and visible wiring.
 
@@ -12,35 +12,35 @@ Photo: [Racing Drone.jpg on Wikimedia Commons](https://commons.wikimedia.org/wik
 
 ## Flight-controller hardware
 
-![SpeedyBee F405 V3 flight controller board](https://store-fhxxhuiq8q.mybigcommerce.com/product_images/img_SpeedyBee_F405_V3_Stack/F405-V3-1.jpg)
+![SpeedyBee F405 V3 flight controller board](images/F405-V3-1-dd18db4e.jpg)
 
 [SpeedyBee F405 V3 official page](https://www.speedybee.com/speedybee-f405-v3-30x30-flight-controller/). Use this as a visual example of a larger FC/ESC stack and labelled solder pads; this exact V3 product page is marked **discontinued**, so it is not a buying recommendation.
 
-![BETAFPV F4 1S 12A AIO flight controller](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV F4 1S 12A AIO flight controller](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 [BETAFPV F4 1S 12A AIO product family](https://betafpv.com/products/f4-1s-12a-flight-controller). An AIO combines FC and ESC on one PCB; features such as receiver, barometer, current sensing and firmware targets vary by specific version. Check the exact board label and revision.
 
 ## Video receiver and antennas
 
-![Walksnail Avatar VRX with HD kit](https://www.caddxfpv.com/cdn/shop/files/VRX_and_V2.webp?v=1760685297&width=2000)
+![Walksnail Avatar VRX with HD kit](images/VRX_and_V2-77ddcb30.webp)
 
 [CADDXFPV / Walksnail Avatar VRX example](https://www.caddxfpv.com/products/walksnail-avatar-fpv-vrx). Video receiver and goggles must match the exact video ecosystem / generation.
 
-![Directional 5.8 GHz patch antenna](https://www.racedayquads.com/cdn/shop/files/lumenier-lumenier-axii-patch-hd-5-8ghz-antenna-choose-polarization-antenna-32443478507633.webp?v=1736965860&width=600)
+![Directional 5.8 GHz patch antenna](images/lumenier-lumenier-axii-patch-hd-5-8ghz-antenna-choose-polarization-antenna-32443478507633-4998583b.webp)
 
 [Lumenier AXII patch antenna listing](https://www.racedayquads.com/products/lumenier-axii-patch-hd-5-8ghz-antenna-lhcp-rhcp). A patch is directional; verify 5.8 GHz support, connector type, and RHCP/LHCP polarization for the system you use.
 
 ## GPS/GNSS module example
 
-![Compact BN-220 style GNSS module](https://readytosky.com/pic/big/1171_2.jpg)
+![Compact BN-220 style GNSS module](images/1171_2-4f1b5db3.jpg)
 
 Example image from a [BN-220 style GPS module listing](https://readytosky.com/). Module board, chipset, antenna, supported protocol, power and whether a compass is integrated can differ; verify the module's own data sheet/pinout.
 
-## GPT-generated 3D-style concept image
+## Project overview visual
 
-![AI-generated FPV build concept crop](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-build-concept-ai.jpg)
+![AI-generated FPV build concept crop](images/fpv-build-concept-ai.jpg)
 
-This is **AI-generated concept art** created for the buildFPV learning project. It is useful for visual orientation only; labels/perspective may be imperfect. Use the manufacturer manuals and the labelled diagrams in [[How FPV Drones Work]] and [[GPS and Flight Controllers]] for technical decisions.
+This is **AI-generated concept art** created for the buildFPV learning project. It is useful for visual orientation only; labels/perspective may be imperfect. Use the manufacturer manuals and the labelled diagrams in [How FPV Drones Work](https://github.com/luckyhegde6/buildFPV/blob/main/docs/wiki-source/How-FPV-Drones-Work.md) and [GPS and Flight Controllers](https://github.com/luckyhegde6/buildFPV/blob/main/docs/wiki-source/GPS-and-Flight-Controllers.md) for technical decisions.
 
 ## Broader UAV electronics reference
 

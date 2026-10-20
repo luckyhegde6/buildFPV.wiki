@@ -1,8 +1,8 @@
 # 🚁 How FPV Drones Work — From Sticks to Flight
 
-![Exploded view of a typical UAV build showing battery, flight controller, ESC, frame, motors, camera and video transmitter](https://www.mouser.in/images/mktg/advantech_uav_infographic/mouser-amphenoluav-infographic-landingpage-breakdown-drone.png)
+![Real FPV racing quadcopter example](images/960px-FPV_Quadrocopter-7aa5cdcd.jpg)
 
-*Image source: [Mouser / Amphenol UAV component breakdown](https://www.mouser.in/amphenol-uav-infographic/). It is a component-location illustration; your specific build may look different.*
+*Real-build photo: [FPV Quadrocopter on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FPV_Quadrocopter.jpg). Use it to identify the broad physical layout; it is not a wiring guide.*
 
 An FPV quadcopter becomes much easier to understand when you separate four systems: **control, flight control, propulsion and video**.
 
@@ -21,9 +21,13 @@ An FPV quadcopter becomes much easier to understand when you separate four syste
 | Optional GPS/GNSS | Supplies position and ground-speed information to the FC |
 | Optional buzzer / Blackbox | Helps find the quad or analyse recorded flight data |
 
+## Next: identify every part
+
+Now continue to **[FPV Drone Parts — One by One](Drone-Parts-One-by-One.md)** for a visual lineup and detailed explanations of the frame, battery, motors, propellers, ESC, flight controller, receiver, camera, video transmitter/receiver, antennas and optional GPS/accessories.
+
 ## 2. How the quad lifts
 
-![SpeedyBee flight controller example](https://store-fhxxhuiq8q.mybigcommerce.com/product_images/img_SpeedyBee_F405_V3_Stack/F405-V3-1.jpg)
+![SpeedyBee flight controller example](images/F405-V3-1-dd18db4e.jpg)
 
 All four propellers accelerate air downwards. The reaction creates upward thrust. If the total vertical thrust is greater than the aircraft's weight, it climbs; if lower, it descends; if it balances weight, it can hover. Tilting the quad points some thrust sideways, which accelerates it forward or sideways.
 
@@ -35,22 +39,22 @@ Two motors rotate clockwise and two counter-clockwise so their reaction torques 
 
 ## 3. Throttle, roll, pitch and yaw
 
-![AI-generated visual concept of a real-style FPV build](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-build-concept-ai.jpg)
+![FPV quadcopter overview concept](images/fpv-build-concept-ai.jpg)
 
-*AI-generated illustrative concept art made for this learning project, not a wiring or motor-order reference. Use the official diagrams below for configuration.*
+*Illustrative concept art for component recognition only; it is not a wiring or motor-order reference. Use the flight-axis and firmware motor-map diagrams below for movement/configuration.*
 
 - **Throttle** changes the overall thrust request. Real flight-control corrections may add/subtract output from individual motors.
 - **Roll** tilts left/right.
 - **Pitch** tilts the nose forward/back.
 - **Yaw** rotates the nose left/right around the vertical axis.
 
-![Throttle, roll, pitch and yaw illustrated](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/flight-axes.svg)
+![Throttle, roll, pitch and yaw illustrated](images/flight-axes.svg)
 
 In Acro/Rate mode, the sticks request rotational rates. The aircraft does not auto-level when you centre the sticks. In Angle mode, self-level behaviour uses the FC's orientation estimate and accelerometer. Learn the difference in Liftoff before flying a real quad.
 
 ## 4. The feedback/control loop
 
-![FPV control-loop diagram](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-control-loop.svg)
+![FPV control-loop diagram](images/fpv-control-loop.svg)
 
 1. Your radio sends stick commands over the control link.
 2. The receiver forwards channels to the FC.
@@ -74,7 +78,7 @@ This loop runs much faster than GPS navigation updates. The **gyro** is central 
 
 ## 6. Real boards: SpeedyBee stack vs BETAFPV AIO
 
-![BETAFPV compact AIO flight controller example](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV compact AIO flight controller example](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 - **Stack:** FC board + separate 4-in-1 ESC, often used in 3.5–7 inch builds.
 - **AIO:** FC and ESC on one board, popular in whoops and toothpick builds. It may include a receiver, OSD, current sensor or barometer, but check the exact revision.

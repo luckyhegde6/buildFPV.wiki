@@ -1,54 +1,49 @@
 # 🚁 buildFPV Wiki — Learn. Practise. Build. Fly safely.
 
-![Beginner FPV](https://img.shields.io/badge/START%20HERE-beginner%20path-0ea5e9?style=for-the-badge) ![Daily habit](https://img.shields.io/badge/DAILY%20HABIT-5%20minutes%20counts-22c55e?style=for-the-badge) ![Safety](https://img.shields.io/badge/ALWAYS-props%20off%20on%20bench-f97316?style=for-the-badge)
+Welcome to the buildFPV visual learning path. Start with the aircraft overview, understand how it flies, then identify each part one by one before moving into radio setup, simulation, configuration and safety. These Wiki-ready pages are maintained in the main repository under `docs/wiki-source/`; reusable diagrams live in `docs/assets/`.
 
-Welcome to the beginner-first field guide for [`luckyhegde6/buildFPV`](https://github.com/luckyhegde6/buildFPV). Start with your RadioMaster Pocket ELRS and Liftoff. Build reliable stick control and technical understanding before buying a complete quad.
+## 🧭 Recommended beginner path
 
-> [!TIP]
-> **The daily habit:** open Liftoff, choose one drill, practise for 5/10/15/20/30+ minutes, then record one win and one next step. If you skip a day, just restart the next day—no guilt, no catch-up marathon.
+1. [FPV System Basics](FPV-System-Basics.md) — understand the control, flight-control, power and video paths.
+2. [How FPV Drones Work](How-FPV-Drones-Work.md) — learn lift, flight axes, motor rotation and feedback control.
+3. **[FPV Drone Parts — One by One](Drone-Parts-One-by-One.md)** — a visual lineup and detailed explanation of the frame, battery, motors, propellers, ESC, flight controller, receiver, camera, video system, antennas and optional GPS/accessories.
+4. [Hardware Gallery](Hardware-Gallery.md) — compare real build photos, boards, antennas and GPS modules.
+5. [RadioMaster Pocket Button Guide](RadioMaster-Pocket-Button-Guide.md) — identify controls and calibrate the radio.
+6. [Pocket ELRS and Liftoff](Pocket-ELRS-and-Liftoff.md) and [Simulator Training](Simulator-Training.md) — build control skills before a real flight.
+7. [Betaflight Basics](Betaflight-Basics.md), [ExpressLRS Basics](ExpressLRS-Basics.md), [Video Systems and Goggles](Video-Systems-and-Goggles.md), [Video Antennas](Video-Antennas-VTX-VRX.md), and [GPS and Flight Controllers](GPS-and-Flight-Controllers.md).
+8. [Bench Safety and Flight Readiness](Bench-Safety-and-Flight-Readiness.md), [Buying Parts in India](Buying-Parts-in-India.md) and [Troubleshooting](Troubleshooting.md).
 
-## 🧭 Pick a path
+## 🖼️ Visual learning path
 
-| Path | Goal | Start here |
-|---|---|---|
-| 🟢 **Start now** | Radio + simulator setup | [[Getting Started]] · [[Pocket ELRS and Liftoff]] · [[RadioMaster Pocket Button Guide]] |
-| 🎮 **Build the habit** | Repeatable daily practice | [[Daily Liftoff Routine]] · [[Learning Journal]] · [[Practice Skills and Race Times]] |
-| 🎛️ **Pocket controls** | Buttons, switches, gimbals and video-study notes | [[RadioMaster Pocket Button Guide]] · [[Pocket Video Walkthrough Notes]] |
-| 🧠 **Understand the aircraft** | Control, power, flight and video systems | [[FPV System Basics]] · [[How FPV Drones Work]] · [[ExpressLRS Basics]] · [[Betaflight Basics]] |
-| 📡 **Understand video and GPS** | VTX/VRX, antenna patterns, GPS data and FC boards | [[Video Antennas VTX VRX]] · [[GPS and Flight Controllers]] |
-| 🛒 **Plan purchases** | Compare compatible parts and local stores | [[Buying Parts in India]] · [[First Build Checklist]] |
-| 🔧 **Configure carefully** | Backups, customisations and troubleshooting | [[Configuration and Customisation]] · [[Troubleshooting]] |
-| 🛡️ **Fly responsibly** | Bench, pre-flight and India checks | [[Bench Safety and Flight Readiness]] · [[India Outdoor Flying Rules]] |
-| 🖼️ **See real hardware** | Real FPV build photos, FC/AIO boards, antennas and GPS | [[Hardware Gallery]] |
-| 🌱 **Explore later** | Open source, digital video, stabilization | [[BuildFPV Projects Library]] · [[Video Systems and Goggles]] · [[References]] |
+### 1. See the whole aircraft
 
-## 🗺️ The learning loop
+![FPV quadcopter overview concept](images/fpv-build-concept-ai.jpg)
 
-```mermaid
-flowchart TD
-    A[Choose one small goal] --> B[Connect and check radio input]
-    B --> C[Practise in Liftoff]
-    C --> D[Log duration, drill and result]
-    D --> E[Save screenshot or lap time if useful]
-    E --> F[Choose one next focus]
-    F --> A
-```
+For a full visual map of the component order, see the [FPV parts lineup](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-parts-lineup.svg).
 
-## ✅ Beginner rules of the road
+*Concept artwork for orientation only. It is not a wiring schematic; component placement and labels can vary from a real build.*
 
-- Use official documentation for the exact product and firmware version.
-- **Remove every propeller** during setup, USB configuration, firmware work, motor testing and bench troubleshooting.
-- Disconnect the battery before soldering or changing wiring.
-- Save a configuration backup before meaningful changes.
-- A radio bind is not a full safety check; receiver mapping, failsafe, motors, video and power also need verification.
-- Check current Indian airspace and radio requirements before outdoor operations. This Wiki is educational, not legal advice.
+### 2. Understand how the drone moves
 
-## 📅 Habit tracker
+![Flight axes: throttle, roll, pitch and yaw](images/flight-axes.svg)
 
-- [ ] Today: one Liftoff session (5 min is enough)
-- [ ] Log the radio used and session duration
-- [ ] Record one win and one difficulty
-- [ ] Add a screenshot or lap time if you captured one
-- [ ] Pick exactly one next-session focus
+Throttle changes the overall thrust request. Roll, pitch and yaw describe rotation around the drone's three axes; the flight controller mixes these requests into motor outputs.
 
-For journaling templates, use the [Learning Journal](Learning-Journal) page or the repository's `docs/learning-log/templates/` files. See the [project source](https://github.com/luckyhegde6/buildFPV) for versioned docs and optional issue forms.
+### 3. Follow the control loop
+
+![Simplified FPV flight-control feedback loop](images/fpv-control-loop.svg)
+
+Your radio sends commands, the flight controller reads sensor feedback and computes corrections, and the ESCs adjust motor power. The gyro is central to fast stabilisation; GPS provides slower navigation data when fitted and configured.
+
+### 4. Continue to the detailed parts lineup
+
+Open [FPV Drone Parts — One by One](Drone-Parts-One-by-One.md) next. It now has a dedicated lineup illustration and custom component diagrams for the frame, battery/power, motors/propellers, FC/ESC and AIO, sensor feedback, ELRS receiver, FPV video, antennas and optional GPS/accessories.
+
+## ✅ Always remember
+
+- Remove every propeller during setup, USB configuration, firmware work, receiver checks and motor testing.
+- Disconnect the LiPo before soldering or changing wiring.
+- Do not assume a radio bind verifies failsafe, motor direction, video or power wiring.
+- Check official documentation and current local airspace/radio rules before outdoor use.
+
+The page sources and reusable diagrams are maintained in the main `buildFPV` repository. The separate live Wiki needs to be synced using `scripts/publish-wiki.sh` after the initial Wiki page is saved.

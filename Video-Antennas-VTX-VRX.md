@@ -1,6 +1,6 @@
 # 📡 FPV Video Links, Antennas and Range
 
-![Walksnail Avatar FPV VRX and HD kit product image](https://www.caddxfpv.com/cdn/shop/files/VRX_and_V2.webp?v=1760685297&width=2000)
+![Walksnail Avatar FPV VRX and HD kit product image](images/VRX_and_V2-77ddcb30.webp)
 
 *Product example: [CADDXFPV / Walksnail Avatar VRX kit](https://www.caddxfpv.com/products/walksnail-avatar-fpv-with-avatar-hd-kit-v2-32g-single). Use the exact product compatibility list before buying.*
 
@@ -14,7 +14,7 @@ VTX means **video transmitter**, not your hand-held radio transmitter. VRX means
 
 ## 2. Common antenna styles
 
-![Directional patch antenna in LHCP/RHCP variants](https://www.racedayquads.com/cdn/shop/files/lumenier-lumenier-axii-patch-hd-5-8ghz-antenna-choose-polarization-antenna-32443478507633.webp?v=1736965860&width=600)
+![Directional patch antenna in LHCP/RHCP variants](images/lumenier-lumenier-axii-patch-hd-5-8ghz-antenna-choose-polarization-antenna-32443478507633-4998583b.webp)
 
 | Type | Pattern / practical use |
 |---|---|

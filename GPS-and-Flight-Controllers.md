@@ -1,6 +1,6 @@
 # 🧭 GPS, GNSS and Flight Controller Boards
 
-![SpeedyBee F405 V3 FC example](https://store-fhxxhuiq8q.mybigcommerce.com/product_images/img_SpeedyBee_F405_V3_Stack/F405-V3-1.jpg)
+![SpeedyBee F405 V3 FC example](images/F405-V3-1-dd18db4e.jpg)
 
 *Example FC hardware. Exact board features vary by revision; see [manufacturer specs](https://www.speedybee.com/speedybee-f405-v3-30x30-flight-controller/). That exact V3 product page is marked discontinued.*
 
@@ -15,7 +15,7 @@
 
 ## 2. GPS module styles
 
-![Compact Beitian BN-220 GPS module example](https://readytosky.com/pic/big/1171_2.jpg)
+![Compact Beitian BN-220 GPS module example](images/1171_2-4f1b5db3.jpg)
 
 | Style | What it means |
 |---|---|
@@ -38,7 +38,7 @@ Do not trust wire colours alone. Follow the exact wiring diagram for the exact b
 
 In Betaflight, enable the appropriate GPS peripheral on the correct UART and select a supported protocol (UBLOX is common; other protocols depend on the module). Confirm the FC shows valid satellite/3D-fix data and sane position/speed before enabling a feature that depends on it.
 
-![GPS data route: satellites to GPS module to flight controller](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/gps-data-chain.svg)
+![GPS data route: satellites to GPS module to flight controller](images/gps-data-chain.svg)
 
 ## 4. What GPS can help with
 
@@ -48,7 +48,7 @@ When supported and correctly configured, GPS data can be used for OSD position/s
 
 ## 5. Stack vs AIO
 
-![BETAFPV F4 1S 12A AIO board example](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV F4 1S 12A AIO board example](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 - **FC + ESC stack:** two main boards stacked; common on larger builds with room for a separate 4-in-1 ESC. Features such as barometer, OSD, Blackbox and Bluetooth vary by model.
 - **AIO:** FC and ESC share one board, saving space/weight. Some variants also include a receiver, VTX, current sensor or barometer.
