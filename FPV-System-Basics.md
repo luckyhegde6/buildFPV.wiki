@@ -1,10 +1,23 @@
 # FPV System Basics
 
-![Real FPV quadcopter example](images/960px-FPV_Quadrocopter-7aa5cdcd.jpg)
+For choosing an aircraft style, see [Drone Categories and Size Guide](Drone-Categories-and-Size-Guide). For hardware/video trade-offs, see [Analog vs Digital FPV Video](Analog-vs-Digital-FPV-Camera-Video-Guide) and [Goggles/VRX Integration](FPV-Goggles-and-VRX-Integration-Guide).
+
+![Real FPV quadcopter example](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/FPV_Quadrocopter.jpg/960px-FPV_Quadrocopter.jpg)
 
 *Real-build photo: [FPV Quadrocopter on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FPV_Quadrocopter.jpg). This is an overview photo, not a wiring diagram.*
 
 FPV means first-person view: an onboard camera transmits live video to compatible goggles or a display. A quad combines several systems that must be compatible but are not the same thing.
+
+![Separate control, video and power paths in an FPV quad](images/fpv-video-link-separation.svg)
+
+## 🎛️ Drone systems and controls — video resources
+
+[![Watch the supplied drone systems and controls video](https://img.youtube.com/vi/sxaEaXcuQA4/hqdefault.jpg)](https://www.youtube.com/watch?v=sxaEaXcuQA4)
+
+- [Drone systems and controls playlist](https://www.youtube.com/playlist?list=PLgMDNELGJ1CYU7vfun-Q7HXsldD-RsocG)
+- [Single video: drone systems and controls](https://www.youtube.com/watch?v=sxaEaXcuQA4)
+
+Use these as guided explanations alongside the diagrams and official manuals. I could not reliably confirm the playlist/video titles from public page metadata, so the links are grouped by the topic supplied with them rather than making claims about their exact syllabus.
 
 ## The control path
 

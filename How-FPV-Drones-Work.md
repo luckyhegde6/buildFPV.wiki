@@ -1,6 +1,6 @@
 # 🚁 How FPV Drones Work — From Sticks to Flight
 
-![Real FPV racing quadcopter example](images/960px-FPV_Quadrocopter-7aa5cdcd.jpg)
+![Real FPV racing quadcopter example](https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/FPV_Quadrocopter.jpg/960px-FPV_Quadrocopter.jpg)
 
 *Real-build photo: [FPV Quadrocopter on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:FPV_Quadrocopter.jpg). Use it to identify the broad physical layout; it is not a wiring guide.*
 
@@ -14,7 +14,7 @@ The diagrams below are deliberately ordered to answer the beginner questions: wh
 
 The radio transmitter is the handheld controller. The **RadioMaster Pocket** is one compact example; the exact switches, display, antennas and case can vary by model.
 
-![RadioMaster Pocket radio controller, charcoal finish](images/POCKET-1000x1000-Charcoal-1-137b3a9d.jpg)
+![RadioMaster Pocket radio controller, charcoal finish](https://radiomasterrc.com/cdn/shop/files/POCKET-1000x1000-Charcoal-1.jpg?v=1750061505)
 
 *Product photo: [RadioMaster Pocket Radio Controller (official manufacturer page)](https://radiomasterrc.com/products/pocket-radio-controller-m2).*
 
@@ -93,11 +93,11 @@ The **gyro** is central to fast stabilisation. GPS is a slower source of positio
 | Optional GPS/GNSS | Supplies position and ground-speed information to the FC |
 | Optional buzzer / Blackbox | Helps find the quad or analyse recorded flight data |
 
-Continue to **[FPV Drone Parts — One by One](Drone-Parts-One-by-One.md)** for a visual lineup and detailed explanations of the frame, battery, motors, propellers, ESC, flight controller, receiver, camera, video transmitter/receiver, antennas and optional GPS/accessories.
+Continue to **[FPV Drone Parts — One by One](Drone-Parts-One-by-One)** for a visual lineup and detailed explanations of the frame, battery, motors, propellers, ESC, flight controller, receiver, camera, video transmitter/receiver, antennas and optional GPS/accessories.
 
 ## 6. Real boards: SpeedyBee stack vs BETAFPV AIO
 
-![BETAFPV compact AIO flight controller example](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
+![BETAFPV compact AIO flight controller example](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
 
 - **Stack:** FC board + separate 4-in-1 ESC, often used in 3.5–7 inch builds.
 - **AIO:** FC and ESC on one board, popular in whoops and toothpick builds. It may include a receiver, OSD, current sensor or barometer, but check the exact revision.
@@ -111,6 +111,15 @@ Continue to **[FPV Drone Parts — One by One](Drone-Parts-One-by-One.md)** for 
 - [ ] Demonstrate throttle, roll, pitch and yaw using the Mode 2 diagram.
 - [ ] Trace the loop from Pocket → receiver → FC → ESCs/motors → gyro feedback.
 - [ ] Practise those movements in Liftoff, then record one win and one next focus.
+
+## 🎛️ Drone systems and controls — video resources
+
+[![Watch the supplied drone systems and controls video](https://img.youtube.com/vi/sxaEaXcuQA4/hqdefault.jpg)](https://www.youtube.com/watch?v=sxaEaXcuQA4)
+
+- [Drone systems and controls playlist](https://www.youtube.com/playlist?list=PLgMDNELGJ1CYU7vfun-Q7HXsldD-RsocG)
+- [Single video: drone systems and controls](https://www.youtube.com/watch?v=sxaEaXcuQA4)
+
+Use these as guided explanations alongside the diagrams and official manuals. I could not reliably confirm the playlist/video titles from public page metadata, so the links are grouped by the topic supplied with them rather than making claims about their exact syllabus.
 
 ## Official references
 

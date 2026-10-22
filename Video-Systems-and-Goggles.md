@@ -1,10 +1,18 @@
 # 📺 FPV Video Systems and Goggles
 
-![Walksnail Avatar video receiver example](images/VRX_and_V2-77ddcb30.webp)
+For step-by-step compatibility and setup, see the [Analog Goggles/VRX guide](Analog-Goggles-and-VRX-Integration), [DJI O3/O4 air-unit and goggles guide](DJI-O3-O4-Goggles-and-Air-Unit-Integration), [Walksnail Avatar guide](Walksnail-Avatar-Goggles-and-Air-Unit-Integration), and [HDZero integration guide](HDZero-Goggles-and-VTX-Integration). The general comparison page is [Analog vs Digital FPV Cameras and Video](Analog-vs-Digital-FPV-Camera-Video-Guide).
+
+For a deeper camera/system comparison see [Analog vs Digital FPV: Cameras, VTX and VRX](Analog-vs-Digital-FPV-Camera-Video-Guide), followed by [FPV Goggles and VRX Integration](FPV-Goggles-and-VRX-Integration-Guide). These are dedicated compatibility guides; this page remains the short overview.
+
+![Walksnail Avatar video receiver example](https://www.caddxfpv.com/cdn/shop/files/VRX_and_V2.webp?v=1760685297&width=2000)
 
 *Manufacturer image: [CADDXFPV / Walksnail VRX](https://www.caddxfpv.com/products/walksnail-avatar-fpv-vrx). Verify compatibility against the exact VRX/goggles and air-unit generation.*
 
-**Choose the video system before buying goggles.** The radio-control link (ELRS) and FPV video link are independent systems. A Pocket ELRS transmitter does not tell you what goggles will work with your quad.
+**Choose the video system before buying goggles.**
+
+For the detailed model-by-model camera / VTX / VRX and goggles compatibility table, start with [FPV Cameras, VTX, VRX and Goggles Compatibility Comparison](FPV-Cameras-VTX-VRX-Compatibility-Comparison), then continue to the dedicated [analog vs digital guide](Analog-vs-Digital-FPV-Camera-Video-Guide) and ecosystem integration pages below.
+
+ The radio-control link (ELRS) and FPV video link are independent systems. A Pocket ELRS transmitter does not tell you what goggles will work with your quad.
 
 ## Main routes
 
