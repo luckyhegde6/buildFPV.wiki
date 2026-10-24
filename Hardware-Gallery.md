@@ -16,13 +16,13 @@ Photo: [Racing Drone.jpg on Wikimedia Commons](https://commons.wikimedia.org/wik
 
 [SpeedyBee F405 V3 official page](https://www.speedybee.com/speedybee-f405-v3-30x30-flight-controller/). Use this as a visual example of a larger FC/ESC stack and labelled solder pads; this exact V3 product page is marked **discontinued**, so it is not a buying recommendation.
 
-![BETAFPV F4 1S 12A AIO flight controller](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV F4 1S 12A AIO flight controller](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 [BETAFPV F4 1S 12A AIO product family](https://betafpv.com/products/f4-1s-12a-flight-controller). An AIO combines FC and ESC on one PCB; features such as receiver, barometer, current sensing and firmware targets vary by specific version. Check the exact board label and revision.
 
 ## Video receiver and antennas
 
-![Walksnail Avatar VRX with HD kit](https://www.caddxfpv.com/cdn/shop/files/VRX_and_V2.webp?v=1760685297&width=2000)
+![Walksnail Avatar VRX with HD kit](images/VRX_and_V2-77ddcb30.webp)
 
 [CADDXFPV / Walksnail Avatar VRX example](https://www.caddxfpv.com/products/walksnail-avatar-fpv-vrx). Video receiver and goggles must match the exact video ecosystem / generation.
 

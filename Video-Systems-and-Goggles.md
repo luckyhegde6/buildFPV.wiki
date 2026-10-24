@@ -4,7 +4,7 @@ For step-by-step compatibility and setup, see the [Analog Goggles/VRX guide](Ana
 
 For a deeper camera/system comparison see [Analog vs Digital FPV: Cameras, VTX and VRX](Analog-vs-Digital-FPV-Camera-Video-Guide), followed by [FPV Goggles and VRX Integration](FPV-Goggles-and-VRX-Integration-Guide). These are dedicated compatibility guides; this page remains the short overview.
 
-![Walksnail Avatar video receiver example](https://www.caddxfpv.com/cdn/shop/files/VRX_and_V2.webp?v=1760685297&width=2000)
+![Walksnail Avatar video receiver example](images/VRX_and_V2-77ddcb30.webp)
 
 *Manufacturer image: [CADDXFPV / Walksnail VRX](https://www.caddxfpv.com/products/walksnail-avatar-fpv-vrx). Verify compatibility against the exact VRX/goggles and air-unit generation.*
 

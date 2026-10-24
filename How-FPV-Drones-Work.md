@@ -144,7 +144,7 @@ Continue to **[FPV Drone Parts — One by One](Drone-Parts-One-by-One)** for a v
 
 ## 6. Real boards: SpeedyBee stack vs BETAFPV AIO
 
-![BETAFPV compact AIO flight controller example](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV compact AIO flight controller example](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 - **Stack:** FC board + separate 4-in-1 ESC, often used in 3.5–7 inch builds.
 - **AIO:** FC and ESC on one board, popular in whoops and toothpick builds. It may include a receiver, OSD, current sensor or barometer, but check the exact revision.

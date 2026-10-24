@@ -43,7 +43,7 @@ Prepare proper hex drivers, nut driver, caliper, torque caution, screw tray, twe
 
 ## Real-world long-range video component
 
-<img src="https://www.caddxfpv.com/cdn/shop/files/Avatar_GT2_Kit.webp?v=1776417737&width=1080" alt="CADDXFPV Walksnail Avatar GT2 camera and video transmitter kit product photo" width="800" />
+<img src="images/Avatar_GT2_Kit-32c02d0f.webp" alt="CADDXFPV Walksnail Avatar GT2 camera and video transmitter kit product photo" width="800" />
 *Manufacturer photo: [CADDXFPV / Walksnail Avatar GT2 Kit](https://www.caddxfpv.com/products/walksnail-avatar-gt2-kit). This is long-range video equipment, not a 7-inch frame. The BETAFPV and CADDXFPV product pages I could verify did not provide a matching 7-inch frame product, so the iFlight AOS 7 photo above remains the size-specific frame example. Use this image only to identify a possible video-system component, and check compatibility and lawful transmit settings.*
 
 ## 4. Range is a mission plan, not a frame specification

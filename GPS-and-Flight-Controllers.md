@@ -48,7 +48,7 @@ When supported and correctly configured, GPS data can be used for OSD position/s
 
 ## 5. Stack vs AIO
 
-![BETAFPV F4 1S 12A AIO board example](https://betafpv.com/cdn/shop/products/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db.jpg?v=1625668950)
+![BETAFPV F4 1S 12A AIO board example](images/567042f830a15bcefdc659371169a57e_9362ab81-dbf4-4962-b600-0cacf58637db-d0ae5509.jpg)
 
 - **FC + ESC stack:** two main boards stacked; common on larger builds with room for a separate 4-in-1 ESC. Features such as barometer, OSD, Blackbox and Bluetooth vary by model.
 - **AIO:** FC and ESC share one board, saving space/weight. Some variants also include a receiver, VTX, current sensor or barometer.

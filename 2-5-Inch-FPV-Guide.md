@@ -8,7 +8,7 @@ A 2.5-inch FPV build uses propellers around **63.5 mm nominal diameter**. Its fr
 
 ## Real-world 2.5-inch product example
 
-<img src="https://betafpv.com/cdn/shop/products/pavo25-whoop-quadcopter_7_4bd247b6-2bc1-4b88-96f2-b20120eee7aa_1200x.jpg?v=1669723784" alt="BETAFPV Pavo25 2.5-inch pusher cinewhoop product photo" width="800" />
+<img src="images/pavo25-whoop-quadcopter_7_4bd247b6-2bc1-4b88-96f2-b20120eee7aa_1200x-a11fa374.jpg" alt="BETAFPV Pavo25 2.5-inch pusher cinewhoop product photo" width="800" />
 *Manufacturer photo: [BETAFPV Pavo25 Whoop Quadcopter](https://betafpv.com/products/pavo25-whoop-quadcopter). The product is described by BETAFPV as a 2.5-inch pusher drone. Check the selected VTX/RX variant and the exact parts included before buying or building.*
 
 ## 1. What is a 2.5-inch quad good for?

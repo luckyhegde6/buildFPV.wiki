@@ -2,13 +2,13 @@
 
 ![Cinewhoop guarded-frame schematic and frame size reference](images/frame-size-reference.svg)
 
-![BETAFPV Pavo35 ducted cinewhoop frame product photo](https://betafpv.com/cdn/shop/files/d2e1b9aec379546f426ce88c187b9234_7825ca02-2d37-40da-a299-8051a920ac4c.jpg?v=1777538418&width=1445)
+![BETAFPV Pavo35 ducted cinewhoop frame product photo](images/d2e1b9aec379546f426ce88c187b9234_7825ca02-2d37-40da-a299-8051a920ac4c-b2c5d85b.jpg)
 
 *Real frame example: BETAFPV Pavo35. The frame listing states 148 mm wheelbase, 92 mm duct diameter, 3 mm top plate, 1.5 mm base plate and 113.9 g frame weight. [BETAFPV frame specifications](https://betafpv.com/products/pavo35-brushless-whoop-frame).*
 
 ### Complete aircraft alongside the frame
 
-<img src="https://betafpv.com/cdn/shop/files/O3_1200x.jpg?v=1700798037" alt="BETAFPV Pavo35 complete cinewhoop aircraft product photo" width="800" />
+<img src="images/O3_1200x-d8423dcf.jpg" alt="BETAFPV Pavo35 complete cinewhoop aircraft product photo" width="800" />
 *Manufacturer photo: [BETAFPV Pavo35 Brushless Whoop Quadcopter](https://betafpv.com/products/pavo35-brushless-whoop-quadcopter). Use this alongside the frame photo above to see how the guarded frame sits within the complete aircraft. This is visual reference only; check the exact frame revision and included payload.*
 
 A cinewhoop is a filming-oriented quad design that often uses guards or ducts around the propellers for selected close-proximity shots. “Cinewhoop” is not a universal size standard; check actual prop diameter, wheelbase, guard dimensions, payload and takeoff weight. Some models marketed as cinewhoops use 2.5-inch, 3.5-inch or other prop sizes.
