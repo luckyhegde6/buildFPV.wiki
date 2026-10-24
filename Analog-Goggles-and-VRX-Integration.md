@@ -1,5 +1,9 @@
 # Analog FPV Goggles and VRX — Integration Tutorial
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution video link diagram from FPV camera through VTX to goggles/VRX" width="1200" />
+
+*High-resolution path overview. This guide covers analog goggles/VRX; verify analog band/channel support, antennas and connectors before connecting equipment.*
+
 ![Analog video system diagram](images/analog-vs-digital-video.svg)
 
 ![CADDXFPV Ratel 2 analog FPV camera product photo](images/CADDXFPVRatel2Camera_c2e413af-99a4-4978-9367-b3ae881ae02f-446f9ced.png)

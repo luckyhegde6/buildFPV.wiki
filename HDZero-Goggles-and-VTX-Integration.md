@@ -1,12 +1,16 @@
 # HDZero Goggles and VTX Integration Guide
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution FPV camera, HDZero VTX, antenna and compatible goggles signal path" width="1200" />
+
+*High-resolution digital-video path overview. Confirm support for the exact HDZero camera, VTX and goggles combination using current manufacturer documentation.*
+
 ![Goggles and VRX integration map](images/goggles-vrx-integration.svg)
 
-![HDZero goggles product photo from the manufacturer's product catalogue](https://static.wixstatic.com/media/967e02_c553e8472fab468e9214fe2a5123e194~mv2.png)
+![HDZero goggles product photo from the manufacturer's product catalogue](images/967e02_c553e8472fab468e9214fe2a5123e194~mv2-ac7024dc.png)
 
 *Real product example: HDZero goggles, shown in the [official HDZero product catalogue](https://www.hd-zero.com/products). Pair them with supported HDZero VTX hardware and follow the current model-specific manual; this is not interchangeable with DJI or Walksnail digital systems.*
 
-![HDZero video receiver module product photo](https://static.wixstatic.com/media/967e02_33e9daad991546f5830572a3e5ea4dff~mv2.png)
+![HDZero video receiver module product photo](images/967e02_33e9daad991546f5830572a3e5ea4dff~mv2-eb3de84e.png)
 
 *Ground-side receiver example: HDZero VRX receiver module, from the same [official manufacturer listing](https://www.hd-zero.com/fpv-hd-video-tranceiver). Verify display output, input voltage, antenna connections and required goggles/display configuration.*
 

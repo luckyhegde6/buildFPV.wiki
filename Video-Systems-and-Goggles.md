@@ -1,5 +1,9 @@
 # 📺 FPV Video Systems and Goggles
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution FPV video path from camera through VTX or digital air unit to compatible goggles" width="1200" />
+
+*High-resolution video-path overview. Analog, DJI, Walksnail and HDZero are not interchangeable simply because they all carry FPV video.*
+
 For step-by-step compatibility and setup, see the [Analog Goggles/VRX guide](Analog-Goggles-and-VRX-Integration), [DJI O3/O4 air-unit and goggles guide](DJI-O3-O4-Goggles-and-Air-Unit-Integration), [Walksnail Avatar guide](Walksnail-Avatar-Goggles-and-Air-Unit-Integration), and [HDZero integration guide](HDZero-Goggles-and-VTX-Integration). The general comparison page is [Analog vs Digital FPV Cameras and Video](Analog-vs-Digital-FPV-Camera-Video-Guide).
 
 For a deeper camera/system comparison see [Analog vs Digital FPV: Cameras, VTX and VRX](Analog-vs-Digital-FPV-Camera-Video-Guide), followed by [FPV Goggles and VRX Integration](FPV-Goggles-and-VRX-Integration-Guide). These are dedicated compatibility guides; this page remains the short overview.

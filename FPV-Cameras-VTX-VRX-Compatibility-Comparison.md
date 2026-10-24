@@ -1,5 +1,9 @@
 # FPV Cameras, VTX, VRX and Goggles — Compatibility Comparison
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution FPV camera, video transmitter, antenna and goggles/VRX path" width="1200" />
+
+*High-resolution signal-path overview. Check the exact camera, VTX/air unit and goggles/VRX model for compatibility; the control receiver is separate.*
+
 ![Analog vs digital FPV video paths](images/analog-vs-digital-video.svg)
 
 ![FPV video ecosystem compatibility overview](images/video-system-ecosystem-matrix.svg)

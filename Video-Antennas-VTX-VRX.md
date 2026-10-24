@@ -1,5 +1,9 @@
 # 📡 FPV Video Links, Antennas and Range
 
+<img src="images/fpv-section-antenna-types.svg" alt="Enlarged high-resolution vector overview of common FPV antenna forms and their use" width="1200" />
+
+*High-resolution antenna reference. Match frequency band, connector, polarization and antenna placement to the selected video system.*
+
 ![Walksnail Avatar FPV VRX and HD kit product image](images/VRX_and_V2-77ddcb30.webp)
 
 *Product example: [CADDXFPV / Walksnail Avatar VRX kit](https://www.caddxfpv.com/products/walksnail-avatar-fpv-with-avatar-hd-kit-v2-32g-single). Use the exact product compatibility list before buying.*

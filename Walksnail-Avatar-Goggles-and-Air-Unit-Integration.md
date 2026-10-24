@@ -1,5 +1,9 @@
 # Walksnail Avatar / CADDXFPV — Goggles, VRX and Air-Unit Integration
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution FPV camera, digital air unit and compatible goggles/VRX signal path" width="1200" />
+
+*High-resolution digital-video path overview. Verify exact Walksnail Avatar camera, air-unit, goggles/VRX generation and firmware; it is not cross-compatible with DJI or HDZero by default.*
+
 ![Goggles and VRX compatibility map](images/goggles-vrx-integration.svg)
 
 ![CADDXFPV Walksnail Avatar HD Pro Kit product photo](images/Pro_62561ada-8f5a-4ec5-a416-cba1d0b7dd77-f08e7a44.jpg)

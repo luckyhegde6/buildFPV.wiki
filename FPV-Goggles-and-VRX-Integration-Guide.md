@@ -1,5 +1,9 @@
 # FPV Goggles and VRX Integration Guide
 
+<img src="images/fpv-section-video-system.svg" alt="Enlarged high-resolution overview connecting FPV camera, VTX/air unit and compatible goggles/VRX" width="1200" />
+
+*High-resolution video-chain overview. Choose goggles/VRX based on the exact supported analog or digital system and generation.*
+
 ![Goggles and receiver integration overview](images/goggles-vrx-integration.svg)
 
 ![CADDXFPV Walksnail Avatar Goggles X product photo](images/041778b25bd172e599bd84f495f87b2d-d2e4fd8c.jpg)
