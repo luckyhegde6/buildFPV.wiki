@@ -6,7 +6,7 @@
 
 ![Digital video systems map](images/analog-vs-digital-video.svg)
 
-![DJI O4 Air Unit Pro product photo](images/9712cbcf1610c37cbbeaf5276cac77d9%40small-0dd88d20.png)
+![DJI O4 Air Unit Pro product photo](images/9712cbcf1610c37cbbeaf5276cac77d9%40small-095afbdb.png)
 
 *Real product photo from the official [DJI Store product listing](https://store.dji.com/product/dji-o4-air-unit-pro). The O4 standard and O4 Pro are distinct variants; use the [official O4 specification page](https://www.dji.com/o4-air-unit/specs) to verify the exact product and compatible goggles.*
 
