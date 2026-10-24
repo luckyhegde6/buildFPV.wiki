@@ -22,7 +22,7 @@ The individual panels below expand the key topics from the supplied overview she
 
 *Section: axes and stick movements — direction cues are generic; firmware motor layout may differ.*
 
-<img src="https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-section-lift-thrust.svg" alt="Expanded quadcopter lift, thrust, airflow and propeller rotation explainer" width="1200" />
+<img src="images/fpv-section-lift-thrust.svg" alt="Expanded quadcopter lift, thrust, airflow and propeller rotation explainer" width="1200" />
 
 *Section: lift and thrust — propellers accelerate air down to generate upward thrust.*
 
