@@ -58,7 +58,7 @@ These short concept animations explain thrust direction and the way front-motor 
 
 <img src="images/fpv-system-basics-high-resolution.svg" alt="High-resolution vector overview of FPV drone hardware, control, video and power systems" width="1200" />
 
-For a full visual map of the component order, see the [FPV parts lineup](https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/fpv-parts-lineup.svg).
+For a full visual map of the component order, see the [FPV parts lineup](images/fpv-parts-lineup.svg).
 
 *A scalable vector overview of the hardware and system paths. It is conceptual, not a wiring schematic; verify every detail against the exact build and manufacturer manual.*
 

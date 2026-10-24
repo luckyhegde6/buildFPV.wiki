@@ -6,9 +6,9 @@
 
 ![Digital video systems map](images/analog-vs-digital-video.svg)
 
-![DJI O4 Air Unit Pro product photo](images/9712cbcf1610c37cbbeaf5276cac77d9%40small-095afbdb.png)
+![DJI O4 Air Unit Pro product photo](images/dji-o4-air-unit-pro-_main-image_-150x150-933bc70b.webp)
 
-*Real product photo from the official [DJI Store product listing](https://store.dji.com/product/dji-o4-air-unit-pro). The O4 standard and O4 Pro are distinct variants; use the [official O4 specification page](https://www.dji.com/o4-air-unit/specs) to verify the exact product and compatible goggles.*
+*Product thumbnail hosted by [FPVGuru](https://fpvguru.in/product/dji-o4-air-unit-pro/); use the [official DJI Store listing](https://store.dji.com/product/dji-o4-air-unit-pro) and [O4 specifications](https://www.dji.com/o4-air-unit/specs) to verify the exact variant and supported goggles.*
 
 This page covers modular **DJI FPV air units** for compatible DIY aircraft. DJI's consumer camera drones are a separate product category; do not treat a Mavic, Mini or other camera-drone camera as a modular air-unit camera for a build.
 

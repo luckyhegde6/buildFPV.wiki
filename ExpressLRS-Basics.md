@@ -1,6 +1,6 @@
 # 📡 ExpressLRS Basics — radio control link
 
-<img src="https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/expresslrs-link-basics-high-resolution.svg" alt="Enlarged ExpressLRS schematic showing transmitter, compatible RF link, aircraft receiver, flight-controller connection, binding checks and failsafe verification" width="1200" />
+<img src="images/expresslrs-link-basics-high-resolution.svg" alt="Enlarged ExpressLRS schematic showing transmitter, compatible RF link, aircraft receiver, flight-controller connection, binding checks and failsafe verification" width="1200" />
 
 *High-resolution conceptual map of the ELRS control path. Radio band, firmware targets and receiver wiring vary by hardware; this is not a pinout.*
 

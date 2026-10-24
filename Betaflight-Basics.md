@@ -1,6 +1,6 @@
 # 🧠 Betaflight Basics — understand before you click
 
-<img src="https://raw.githubusercontent.com/luckyhegde6/buildFPV/main/docs/assets/betaflight-basics-high-resolution.svg" alt="Enlarged Betaflight beginner setup map showing safe USB connection, tab order, receiver checks, modes, backup and propeller-off motor checks" width="1200" />
+<img src="images/betaflight-basics-high-resolution.svg" alt="Enlarged Betaflight beginner setup map showing safe USB connection, tab order, receiver checks, modes, backup and propeller-off motor checks" width="1200" />
 
 *High-resolution first-setup flow. Exact tabs, firmware targets and settings depend on the FC board and Betaflight version; remove all propellers before working on a real quad.*
 
